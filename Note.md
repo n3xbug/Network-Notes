@@ -8,189 +8,189 @@
 
 # Table of Contents
 
-* [2. Computer Networking Foundations](#2-computer-networking-foundations)
-  * [2.1 What is a computer network?](#21-what-is-a-computer-network)
-  * [2.2 What is a packet?](#22-what-is-a-packet)
-  * [2.3 What is an IP address?](#23-what-is-an-ip-address)
-  * [2.4 Host, client and server](#24-host-client-and-server)
-  * [2.5 What is an ISP?](#25-what-is-an-isp)
-  * [2.6 NIC, Ethernet and LAN port](#26-nic-ethernet-and-lan-port)
-  * [2.7 MAC address](#27-mac-address)
-* [3. Network Devices](#3-network-devices)
-  * [3.1 Hub](#31-hub)
-  * [3.2 Switch](#32-switch)
-  * [3.3 Router](#33-router)
-  * [3.4 Modem](#34-modem)
-  * [3.5 Repeater](#35-repeater)
-  * [3.6 Wireless access point](#36-wireless-access-point)
-* [4. Network Topologies](#4-network-topologies)
-  * [4.1 Bus topology](#41-bus-topology)
-  * [4.2 Star topology](#42-star-topology)
-  * [4.3 Ring topology](#43-ring-topology)
-  * [4.4 Hybrid topology](#44-hybrid-topology)
-  * [4.5 Mesh topology](#45-mesh-topology)
-  * [4.6 Wireless topology](#46-wireless-topology)
-* [5. OSI Model](#5-osi-model)
-  * [5.1 What is the OSI model?](#51-what-is-the-osi-model)
-  * [5.2 Layer 7 — Application](#52-layer-7--application)
-  * [5.3 Layer 6 — Presentation](#53-layer-6--presentation)
-  * [5.4 Layer 5 — Session](#54-layer-5--session)
-  * [5.5 Layer 4 — Transport](#55-layer-4--transport)
-  * [5.6 Layer 3 — Network](#56-layer-3--network)
-  * [5.7 Layer 2 — Data Link](#57-layer-2--data-link)
-  * [5.8 Layer 1 — Physical](#58-layer-1--physical)
-* [6. TCP/IP Model](#6-tcpip-model)
-  * [6.1 What is TCP/IP?](#61-what-is-tcpip)
-  * [6.2 Four-layer and five-layer versions](#62-four-layer-and-five-layer-versions)
-  * [6.3 OSI versus TCP/IP](#63-osi-versus-tcpip)
-  * [6.4 Encapsulation and decapsulation](#64-encapsulation-and-decapsulation)
-* [7. DHCP, ARP and DNS](#7-dhcp-arp-and-dns)
-  * [7.1 DHCP](#71-dhcp)
-  * [7.2 DORA process](#72-dora-process)
-  * [7.3 ARP](#73-arp)
-  * [7.4 DNS](#74-dns)
-* [8. TCP — Transmission Control Protocol](#8-tcp--transmission-control-protocol)
-  * [8.1 What is TCP?](#81-what-is-tcp)
-  * [8.2 Sequence numbers](#82-sequence-numbers)
-  * [8.3 Acknowledgement numbers](#83-acknowledgement-numbers)
-  * [8.4 TCP header length / Data Offset](#84-tcp-header-length--data-offset)
-  * [8.5 Reserved bits](#85-reserved-bits)
-  * [8.6 TCP control flags](#86-tcp-control-flags)
-  * [8.7 Window size and flow control](#87-window-size-and-flow-control)
-  * [8.8 Checksum](#88-checksum)
-  * [8.9 Urgent pointer and options](#89-urgent-pointer-and-options)
-* [9. UDP — User Datagram Protocol](#9-udp--user-datagram-protocol)
-  * [9.1 What is UDP?](#91-what-is-udp)
-  * [9.2 UDP header](#92-udp-header)
-  * [9.3 TCP versus UDP](#93-tcp-versus-udp)
-* [10. Firewalls and Practical Windows Commands](#10-firewalls-and-practical-windows-commands)
-  * [10.1 What is a firewall?](#101-what-is-a-firewall)
-  * [10.2 The four firewall types](#102-the-four-firewall-types)
-  * [10.3 Windows PowerShell commands](#103-windows-powershell-commands)
-* [11. Cryptography](#11-cryptography)
-  * [11.1 What is cryptography?](#111-what-is-cryptography)
-  * [11.2 Basic terms](#112-basic-terms)
-  * [11.3 Symmetric encryption](#113-symmetric-encryption)
-  * [11.4 Diffie–Hellman key agreement](#114-diffiehellman-key-agreement)
-  * [11.5 Asymmetric encryption](#115-asymmetric-encryption)
-  * [11.6 Symmetric versus asymmetric](#116-symmetric-versus-asymmetric)
-  * [11.7 Algorithms mentioned in the video](#117-algorithms-mentioned-in-the-video)
-* [12. Conceptual Connections — How Everything Works Together](#12-conceptual-connections--how-everything-works-together)
-  * [12.1 How the concepts link](#121-how-the-concepts-link)
-  * [12.2 Opening a website — end to end](#122-opening-a-website--end-to-end)
-* [13. Critical Analysis and Technical Clarifications](#13-critical-analysis-and-technical-clarifications)
-* [14. Common Mistakes and Misconceptions](#14-common-mistakes-and-misconceptions)
-* [15. Quick Revision Sheet](#15-quick-revision-sheet)
-* [16. Ten Most Important Takeaways](#16-ten-most-important-takeaways)
-* [17. Practical Exercises](#17-practical-exercises)
-* [18. Subnetting and CIDR](#18-subnetting-and-cidr)
-  * [18.1 Why subnetting matters](#181-why-subnetting-matters)
-  * [18.2 Key terms](#182-key-terms)
-  * [18.3 Common CIDR blocks](#183-common-cidr-blocks)
-  * [18.4 Worked example: 192.168.1.0/26](#184-worked-example-1921681026)
-  * [18.5 Private IP ranges (RFC 1918)](#185-private-ip-ranges-rfc-1918)
-  * [18.6 Practice problems](#186-practice-problems)
-* [19. VLANs and Trunking](#19-vlans-and-trunking)
-  * [19.1 What is a VLAN?](#191-what-is-a-vlan)
-  * [19.2 Access ports vs trunk ports](#192-access-ports-vs-trunk-ports)
-  * [19.3 802.1Q tagging](#193-8021q-tagging)
-  * [19.4 Inter-VLAN routing](#194-inter-vlan-routing)
-  * [19.5 Common VLAN mistakes](#195-common-vlan-mistakes)
-* [20. Routing Protocols](#20-routing-protocols)
-  * [20.1 Static vs dynamic routing](#201-static-vs-dynamic-routing)
-  * [20.2 Interior vs exterior protocols](#202-interior-vs-exterior-protocols)
-  * [20.3 OSPF (Open Shortest Path First)](#203-ospf-open-shortest-path-first)
-  * [20.4 BGP (Border Gateway Protocol)](#204-bgp-border-gateway-protocol)
-  * [20.5 Route selection order (simplified)](#205-route-selection-order-simplified)
-  * [20.6 Useful routing commands (Cisco-style)](#206-useful-routing-commands-cisco-style)
-* [21. TLS/HTTPS Deep-Dive](#21-tlshttps-deep-dive)
-  * [21.1 What TLS provides](#211-what-tls-provides)
-  * [21.2 TLS 1.3 handshake (simplified)](#212-tls-13-handshake-simplified)
-  * [21.3 Certificates and trust](#213-certificates-and-trust)
-  * [21.4 Why HTTPS uses both asymmetric and symmetric crypto](#214-why-https-uses-both-asymmetric-and-symmetric-crypto)
-  * [21.5 Common TLS issues](#215-common-tls-issues)
-  * [21.6 Useful tools](#216-useful-tools)
-* [22. IPv6 Essentials](#22-ipv6-essentials)
-  * [22.1 Why IPv6?](#221-why-ipv6)
-  * [22.2 Address format](#222-address-format)
-  * [22.3 Address types](#223-address-types)
-  * [22.4 Key differences from IPv4](#224-key-differences-from-ipv4)
-  * [22.5 Neighbor Discovery (NDP)](#225-neighbor-discovery-ndp)
-  * [22.6 SLAAC (Stateless Address Autoconfiguration)](#226-slaac-stateless-address-autoconfiguration)
-* [23. Wireshark Lab Guide](#23-wireshark-lab-guide)
-  * [23.1 Setup](#231-setup)
-  * [23.2 Essential display filters](#232-essential-display-filters)
-  * [23.3 Lab 1 — Capture a TCP handshake](#233-lab-1--capture-a-tcp-handshake)
-  * [23.4 Lab 2 — Capture DNS](#234-lab-2--capture-dns)
-  * [23.5 Lab 3 — Capture DHCP](#235-lab-3--capture-dhcp)
-  * [23.6 Lab 4 — Capture ARP](#236-lab-4--capture-arp)
-  * [23.7 Lab 5 — Capture TLS handshake](#237-lab-5--capture-tls-handshake)
-  * [23.8 Lab 6 — Analyze a slow connection](#238-lab-6--analyze-a-slow-connection)
-* [24. Network Security Fundamentals](#24-network-security-fundamentals)
-  * [24.1 Defense in depth](#241-defense-in-depth)
-  * [24.2 Common attack types](#242-common-attack-types)
-  * [24.3 VPN basics](#243-vpn-basics)
-  * [24.4 Zero trust](#244-zero-trust)
-  * [24.5 Security best practices](#245-security-best-practices)
-* [25. Cloud Networking Basics](#25-cloud-networking-basics)
-  * [25.1 What changes in the cloud](#251-what-changes-in-the-cloud)
-  * [25.2 Key cloud networking concepts](#252-key-cloud-networking-concepts)
-  * [25.3 VPC design basics](#253-vpc-design-basics)
-  * [25.4 Common cloud networking patterns](#254-common-cloud-networking-patterns)
-  * [25.5 Cloud security considerations](#255-cloud-security-considerations)
-* [26. Interview Questions and Answers](#26-interview-questions-and-answers)
-  * [26.1 Beginner](#261-beginner)
-  * [26.2 Intermediate](#262-intermediate)
-  * [26.3 Advanced](#263-advanced)
-  * [26.4 Scenario-based](#264-scenario-based)
-* [27. Flashcards (Q&A Format)](#27-flashcards-qa-format)
-* [28. Port Numbers Reference](#28-port-numbers-reference)
-  * [28.1 Well-known ports (0–1023)](#281-well-known-ports-01023)
-  * [28.2 Registered ports (1024–49151) — selected](#282-registered-ports-102449151--selected)
-  * [28.3 Ephemeral ports (49152–65535)](#283-ephemeral-ports-4915265535)
-* [29. Cable Types and Connectors](#29-cable-types-and-connectors)
-  * [29.1 Copper Ethernet cables](#291-copper-ethernet-cables)
-  * [29.2 Connectors](#292-connectors)
-  * [29.3 Fiber optic](#293-fiber-optic)
-  * [29.4 Straight-through vs crossover](#294-straight-through-vs-crossover)
-* [30. Network Troubleshooting Methodology](#30-network-troubleshooting-methodology)
-  * [30.1 Structured approach](#301-structured-approach)
-  * [30.2 OSI-model troubleshooting](#302-osi-model-troubleshooting)
-  * [30.3 Common symptoms and causes](#303-common-symptoms-and-causes)
-  * [30.4 Useful tools](#304-useful-tools)
-* [31. Network Performance Metrics](#31-network-performance-metrics)
-  * [31.1 Key metrics](#311-key-metrics)
-  * [31.2 Bandwidth-delay product (BDP)](#312-bandwidth-delay-product-bdp)
-  * [31.3 QoS (Quality of Service)](#313-qos-quality-of-service)
-  * [31.4 Measuring performance](#314-measuring-performance)
-* [32. Wireless Networking Deep-Dive](#32-wireless-networking-deep-dive)
-  * [32.1 Wi-Fi standards](#321-wi-fi-standards)
-  * [32.2 Frequency bands](#322-frequency-bands)
-  * [32.3 Channel width](#323-channel-width)
-  * [32.4 Security](#324-security)
-  * [32.5 Wi-Fi troubleshooting](#325-wi-fi-troubleshooting)
-  * [32.6 Site survey](#326-site-survey)
-* [33. Network Documentation and Diagrams](#33-network-documentation-and-diagrams)
-  * [33.1 Why document](#331-why-document)
-  * [33.2 What to document](#332-what-to-document)
-  * [33.3 Diagram types](#333-diagram-types)
-  * [33.4 Tools](#334-tools)
-* [34. Command-Line Cheat Sheet](#34-command-line-cheat-sheet)
-  * [34.1 Windows](#341-windows)
-  * [34.2 Linux](#342-linux)
-  * [34.3 macOS](#343-macos)
-* [35. Study Plan and Revision Schedule](#35-study-plan-and-revision-schedule)
-  * [35.1 4-week plan](#351-4-week-plan)
-  * [35.2 Spaced repetition](#352-spaced-repetition)
-  * [35.3 Active recall techniques](#353-active-recall-techniques)
-  * [35.4 Mock interview schedule](#354-mock-interview-schedule)
-* [36. What to Learn Next](#36-what-to-learn-next)
+* [1. Computer Networking Foundations](#1-computer-networking-foundations)
+  * [1.1 What is a computer network?](#11-what-is-a-computer-network)
+  * [1.2 What is a packet?](#12-what-is-a-packet)
+  * [1.3 What is an IP address?](#13-what-is-an-ip-address)
+  * [1.4 Host, client and server](#14-host-client-and-server)
+  * [1.5 What is an ISP?](#15-what-is-an-isp)
+  * [1.6 NIC, Ethernet and LAN port](#16-nic-ethernet-and-lan-port)
+  * [1.7 MAC address](#17-mac-address)
+* [2. Network Devices](#2-network-devices)
+  * [2.1 Hub](#21-hub)
+  * [2.2 Switch](#22-switch)
+  * [2.3 Router](#23-router)
+  * [2.4 Modem](#24-modem)
+  * [2.5 Repeater](#25-repeater)
+  * [2.6 Wireless access point](#26-wireless-access-point)
+* [3. Network Topologies](#3-network-topologies)
+  * [3.1 Bus topology](#31-bus-topology)
+  * [3.2 Star topology](#32-star-topology)
+  * [3.3 Ring topology](#33-ring-topology)
+  * [3.4 Hybrid topology](#34-hybrid-topology)
+  * [3.5 Mesh topology](#35-mesh-topology)
+  * [3.6 Wireless topology](#36-wireless-topology)
+* [4. OSI Model](#4-osi-model)
+  * [4.1 What is the OSI model?](#41-what-is-the-osi-model)
+  * [4.2 Layer 7 — Application](#42-layer-7--application)
+  * [4.3 Layer 6 — Presentation](#43-layer-6--presentation)
+  * [4.4 Layer 5 — Session](#44-layer-5--session)
+  * [4.5 Layer 4 — Transport](#45-layer-4--transport)
+  * [4.6 Layer 3 — Network](#46-layer-3--network)
+  * [4.7 Layer 2 — Data Link](#47-layer-2--data-link)
+  * [4.8 Layer 1 — Physical](#48-layer-1--physical)
+* [5. TCP/IP Model](#5-tcpip-model)
+  * [5.1 What is TCP/IP?](#51-what-is-tcpip)
+  * [5.2 Four-layer and five-layer versions](#52-four-layer-and-five-layer-versions)
+  * [5.3 OSI versus TCP/IP](#53-osi-versus-tcpip)
+  * [5.4 Encapsulation and decapsulation](#54-encapsulation-and-decapsulation)
+* [6. DHCP, ARP and DNS](#6-dhcp-arp-and-dns)
+  * [6.1 DHCP](#61-dhcp)
+  * [6.2 DORA process](#62-dora-process)
+  * [6.3 ARP](#63-arp)
+  * [6.4 DNS](#64-dns)
+* [7. TCP — Transmission Control Protocol](#7-tcp--transmission-control-protocol)
+  * [7.1 What is TCP?](#71-what-is-tcp)
+  * [7.2 Sequence numbers](#72-sequence-numbers)
+  * [7.3 Acknowledgement numbers](#73-acknowledgement-numbers)
+  * [7.4 TCP header length / Data Offset](#74-tcp-header-length--data-offset)
+  * [7.5 Reserved bits](#75-reserved-bits)
+  * [7.6 TCP control flags](#76-tcp-control-flags)
+  * [7.7 Window size and flow control](#77-window-size-and-flow-control)
+  * [7.8 Checksum](#78-checksum)
+  * [7.9 Urgent pointer and options](#79-urgent-pointer-and-options)
+* [8. UDP — User Datagram Protocol](#8-udp--user-datagram-protocol)
+  * [8.1 What is UDP?](#81-what-is-udp)
+  * [8.2 UDP header](#82-udp-header)
+  * [8.3 TCP versus UDP](#83-tcp-versus-udp)
+* [9. Firewalls and Practical Windows Commands](#9-firewalls-and-practical-windows-commands)
+  * [9.1 What is a firewall?](#91-what-is-a-firewall)
+  * [9.2 The four firewall types](#92-the-four-firewall-types)
+  * [9.3 Windows PowerShell commands](#93-windows-powershell-commands)
+* [10. Cryptography](#10-cryptography)
+  * [10.1 What is cryptography?](#101-what-is-cryptography)
+  * [10.2 Basic terms](#102-basic-terms)
+  * [10.3 Symmetric encryption](#103-symmetric-encryption)
+  * [10.4 Diffie–Hellman key agreement](#104-diffiehellman-key-agreement)
+  * [10.5 Asymmetric encryption](#105-asymmetric-encryption)
+  * [10.6 Symmetric versus asymmetric](#106-symmetric-versus-asymmetric)
+  * [10.7 Algorithms mentioned in the video](#107-algorithms-mentioned-in-the-video)
+* [11. Conceptual Connections — How Everything Works Together](#11-conceptual-connections--how-everything-works-together)
+  * [11.1 How the concepts link](#111-how-the-concepts-link)
+  * [11.2 Opening a website — end to end](#112-opening-a-website--end-to-end)
+* [12. Critical Analysis and Technical Clarifications](#12-critical-analysis-and-technical-clarifications)
+* [13. Common Mistakes and Misconceptions](#13-common-mistakes-and-misconceptions)
+* [14. Quick Revision Sheet](#14-quick-revision-sheet)
+* [15. Ten Most Important Takeaways](#15-ten-most-important-takeaways)
+* [16. Practical Exercises](#16-practical-exercises)
+* [17. Subnetting and CIDR](#17-subnetting-and-cidr)
+  * [17.1 Why subnetting matters](#171-why-subnetting-matters)
+  * [17.2 Key terms](#172-key-terms)
+  * [17.3 Common CIDR blocks](#173-common-cidr-blocks)
+  * [17.4 Worked example: 192.168.1.0/26](#174-worked-example-1921681026)
+  * [17.5 Private IP ranges (RFC 1918)](#175-private-ip-ranges-rfc-1918)
+  * [17.6 Practice problems](#176-practice-problems)
+* [18. VLANs and Trunking](#18-vlans-and-trunking)
+  * [18.1 What is a VLAN?](#181-what-is-a-vlan)
+  * [18.2 Access ports vs trunk ports](#182-access-ports-vs-trunk-ports)
+  * [18.3 802.1Q tagging](#183-8021q-tagging)
+  * [18.4 Inter-VLAN routing](#184-inter-vlan-routing)
+  * [18.5 Common VLAN mistakes](#185-common-vlan-mistakes)
+* [19. Routing Protocols](#19-routing-protocols)
+  * [19.1 Static vs dynamic routing](#191-static-vs-dynamic-routing)
+  * [19.2 Interior vs exterior protocols](#192-interior-vs-exterior-protocols)
+  * [19.3 OSPF (Open Shortest Path First)](#193-ospf-open-shortest-path-first)
+  * [19.4 BGP (Border Gateway Protocol)](#194-bgp-border-gateway-protocol)
+  * [19.5 Route selection order (simplified)](#195-route-selection-order-simplified)
+  * [19.6 Useful routing commands (Cisco-style)](#196-useful-routing-commands-cisco-style)
+* [20. TLS/HTTPS Deep-Dive](#20-tlshttps-deep-dive)
+  * [20.1 What TLS provides](#201-what-tls-provides)
+  * [20.2 TLS 1.3 handshake (simplified)](#202-tls-13-handshake-simplified)
+  * [20.3 Certificates and trust](#203-certificates-and-trust)
+  * [20.4 Why HTTPS uses both asymmetric and symmetric crypto](#204-why-https-uses-both-asymmetric-and-symmetric-crypto)
+  * [20.5 Common TLS issues](#205-common-tls-issues)
+  * [20.6 Useful tools](#206-useful-tools)
+* [21. IPv6 Essentials](#21-ipv6-essentials)
+  * [21.1 Why IPv6?](#211-why-ipv6)
+  * [21.2 Address format](#212-address-format)
+  * [21.3 Address types](#213-address-types)
+  * [21.4 Key differences from IPv4](#214-key-differences-from-ipv4)
+  * [21.5 Neighbor Discovery (NDP)](#215-neighbor-discovery-ndp)
+  * [21.6 SLAAC (Stateless Address Autoconfiguration)](#216-slaac-stateless-address-autoconfiguration)
+* [22. Wireshark Lab Guide](#22-wireshark-lab-guide)
+  * [22.1 Setup](#221-setup)
+  * [22.2 Essential display filters](#222-essential-display-filters)
+  * [22.3 Lab 1 — Capture a TCP handshake](#223-lab-1--capture-a-tcp-handshake)
+  * [22.4 Lab 2 — Capture DNS](#224-lab-2--capture-dns)
+  * [22.5 Lab 3 — Capture DHCP](#225-lab-3--capture-dhcp)
+  * [22.6 Lab 4 — Capture ARP](#226-lab-4--capture-arp)
+  * [22.7 Lab 5 — Capture TLS handshake](#227-lab-5--capture-tls-handshake)
+  * [22.8 Lab 6 — Analyze a slow connection](#228-lab-6--analyze-a-slow-connection)
+* [23. Network Security Fundamentals](#23-network-security-fundamentals)
+  * [23.1 Defense in depth](#231-defense-in-depth)
+  * [23.2 Common attack types](#232-common-attack-types)
+  * [23.3 VPN basics](#233-vpn-basics)
+  * [23.4 Zero trust](#234-zero-trust)
+  * [23.5 Security best practices](#235-security-best-practices)
+* [24. Cloud Networking Basics](#24-cloud-networking-basics)
+  * [24.1 What changes in the cloud](#241-what-changes-in-the-cloud)
+  * [24.2 Key cloud networking concepts](#242-key-cloud-networking-concepts)
+  * [24.3 VPC design basics](#243-vpc-design-basics)
+  * [24.4 Common cloud networking patterns](#244-common-cloud-networking-patterns)
+  * [24.5 Cloud security considerations](#245-cloud-security-considerations)
+* [25. Interview Questions and Answers](#25-interview-questions-and-answers)
+  * [25.1 Beginner](#251-beginner)
+  * [25.2 Intermediate](#252-intermediate)
+  * [25.3 Advanced](#253-advanced)
+  * [25.4 Scenario-based](#254-scenario-based)
+* [26. Flashcards (Q&A Format)](#26-flashcards-qa-format)
+* [27. Port Numbers Reference](#27-port-numbers-reference)
+  * [27.1 Well-known ports (0–1023)](#271-well-known-ports-01023)
+  * [27.2 Registered ports (1024–49151) — selected](#272-registered-ports-102449151--selected)
+  * [27.3 Ephemeral ports (49152–65535)](#273-ephemeral-ports-4915265535)
+* [28. Cable Types and Connectors](#28-cable-types-and-connectors)
+  * [28.1 Copper Ethernet cables](#281-copper-ethernet-cables)
+  * [28.2 Connectors](#282-connectors)
+  * [28.3 Fiber optic](#283-fiber-optic)
+  * [28.4 Straight-through vs crossover](#284-straight-through-vs-crossover)
+* [29. Network Troubleshooting Methodology](#29-network-troubleshooting-methodology)
+  * [29.1 Structured approach](#291-structured-approach)
+  * [29.2 OSI-model troubleshooting](#292-osi-model-troubleshooting)
+  * [29.3 Common symptoms and causes](#293-common-symptoms-and-causes)
+  * [29.4 Useful tools](#294-useful-tools)
+* [30. Network Performance Metrics](#30-network-performance-metrics)
+  * [30.1 Key metrics](#301-key-metrics)
+  * [30.2 Bandwidth-delay product (BDP)](#302-bandwidth-delay-product-bdp)
+  * [30.3 QoS (Quality of Service)](#303-qos-quality-of-service)
+  * [30.4 Measuring performance](#304-measuring-performance)
+* [31. Wireless Networking Deep-Dive](#31-wireless-networking-deep-dive)
+  * [31.1 Wi-Fi standards](#311-wi-fi-standards)
+  * [31.2 Frequency bands](#312-frequency-bands)
+  * [31.3 Channel width](#313-channel-width)
+  * [31.4 Security](#314-security)
+  * [31.5 Wi-Fi troubleshooting](#315-wi-fi-troubleshooting)
+  * [31.6 Site survey](#316-site-survey)
+* [32. Network Documentation and Diagrams](#32-network-documentation-and-diagrams)
+  * [32.1 Why document](#321-why-document)
+  * [32.2 What to document](#322-what-to-document)
+  * [32.3 Diagram types](#323-diagram-types)
+  * [32.4 Tools](#324-tools)
+* [33. Command-Line Cheat Sheet](#33-command-line-cheat-sheet)
+  * [33.1 Windows](#331-windows)
+  * [33.2 Linux](#332-linux)
+  * [33.3 macOS](#333-macos)
+* [34. Study Plan and Revision Schedule](#34-study-plan-and-revision-schedule)
+  * [34.1 4-week plan](#341-4-week-plan)
+  * [34.2 Spaced repetition](#342-spaced-repetition)
+  * [34.3 Active recall techniques](#343-active-recall-techniques)
+  * [34.4 Mock interview schedule](#344-mock-interview-schedule)
+* [35. What to Learn Next](#35-what-to-learn-next)
 
 ---
 
-# 2. Computer Networking Foundations
+# 1. Computer Networking Foundations
 
-## 2.1 What is a computer network?
+## 1.1 What is a computer network?
 
 A **computer network** is a group of connected devices that can exchange information and share resources.
 
@@ -236,7 +236,7 @@ flowchart TD
     Router --- Printer
 ```
 
-## 2.2 What is a packet?
+## 1.2 What is a packet?
 
 When an application sends data, networking protocols package it into units that can be transmitted across a network. At the IP layer, the unit is called a **packet**.
 
@@ -267,7 +267,7 @@ Why divide data?
 - Path MTU Discovery (PMTUD) determines the smallest MTU along a path.
 - **Jumbo frames:** up to 9000 bytes (data center, requires end-to-end support).
 
-## 2.3 What is an IP address?
+## 1.3 What is an IP address?
 
 An **Internet Protocol (IP) address** is a logical address used to identify an interface on an IP network.
 
@@ -306,7 +306,7 @@ Classful addressing is obsolete; CIDR replaced it.
 | 255.255.255.255 | Limited broadcast |
 | 224.0.0.1 | All hosts on local segment |
 
-## 2.4 Host, client and server
+## 1.4 Host, client and server
 
 - **Host:** A device connected to a network that can send or receive network communication.
 - **Client:** A program or device that requests a service.
@@ -332,7 +332,7 @@ A single computer can act as a client in one interaction and a server in another
 | Peer-to-peer (P2P) | Nodes act as both client and server | BitTorrent, some VoIP |
 | Hybrid | Mix of both | Skype (historically), blockchain |
 
-## 2.5 What is an ISP?
+## 1.5 What is an ISP?
 
 An **Internet Service Provider (ISP)** is a company or organization that provides internet connectivity.
 
@@ -358,7 +358,7 @@ The ISP connects a customer's network to other networks and the wider internet.
 | 5G/LTE | 50 Mbps–1 Gbps | Radio |
 | Satellite | 10–200 Mbps | Radio (geostationary/LEO) |
 
-## 2.6 NIC, Ethernet and LAN port
+## 1.6 NIC, Ethernet and LAN port
 
 A **Network Interface Card (NIC)** is the hardware or virtual interface that enables a device to connect to a network.
 
@@ -389,7 +389,7 @@ The NIC handles link-level communication and physical transmission functions app
 - **Full-duplex:** Send and receive simultaneously (modern switches).
 - **Duplex mismatch:** One side full, one half → collisions, poor performance.
 
-## 2.7 MAC address
+## 1.7 MAC address
 
 A **Media Access Control (MAC) address** is a link-layer address used by technologies such as Ethernet and Wi-Fi to identify an interface on a local link.
 
@@ -431,9 +431,9 @@ Key points:
 
 ---
 
-# 3. Network Devices
+# 2. Network Devices
 
-## 3.1 Hub
+## 2.1 Hub
 
 A **hub** is a basic Layer 1 device. It repeats incoming electrical signals out of its other ports.
 
@@ -449,7 +449,7 @@ Characteristics:
 - A switch creates one collision domain per port.
 - More collision domains = fewer collisions = better performance.
 
-## 3.2 Switch
+## 2.2 Switch
 
 A **network switch** commonly operates at Layer 2. It learns source MAC addresses and uses its MAC address table to forward known unicast Ethernet frames toward the appropriate port.
 
@@ -490,7 +490,7 @@ Bundles multiple physical links into one logical link:
 - Requires configuration on both ends.
 - Uses LACP (802.3ad) or static (PAgP, mode on).
 
-## 3.3 Router
+## 2.3 Router
 
 A **router** connects different IP networks and forwards packets based on IP addressing and its routing table.
 
@@ -517,7 +517,7 @@ A router may also provide NAT, DHCP, firewall features and Wi-Fi when these func
 If multiple routes match a destination, the **most specific** (longest prefix) wins.
 - 10.1.2.3 matches 10.0.0.0/8, 10.1.0.0/16, and 10.1.2.0/24 → /24 wins.
 
-## 3.4 Modem
+## 2.4 Modem
 
 A **modem** is a device that adapts data to the signalling system used by an access network. The details depend on the technology (DSL, cable, etc.).
 
@@ -533,7 +533,7 @@ Modern fiber systems use optical network terminals or similar equipment; the ter
 | Cellular modem | Radio | LTE/5G |
 | Dial-up modem | Telephone | Obsolete (56 kbps) |
 
-## 3.5 Repeater
+## 2.5 Repeater
 
 A **repeater** regenerates or retransmits a signal to extend the reach of a communication medium.
 
@@ -547,7 +547,7 @@ A Wi-Fi range extender/repeater receives wireless traffic and retransmits it. Pe
 | Extender | Similar to repeater; may use different channel | Varies |
 | Mesh node | Dedicated backhaul; seamless roaming | Best (with wired or dedicated wireless backhaul) |
 
-## 3.6 Wireless access point
+## 2.6 Wireless access point
 
 A **wireless access point (AP)** allows Wi-Fi devices to connect to a wired network.
 
@@ -592,11 +592,11 @@ flowchart LR
 
 ---
 
-# 4. Network Topologies
+# 3. Network Topologies
 
 A **network topology** describes how network devices and links are arranged, physically or logically.
 
-## 4.1 Bus topology
+## 3.1 Bus topology
 
 All devices share one main backbone cable.
 
@@ -615,7 +615,7 @@ flowchart LR
     A[PC 1] --- B[PC 2] --- C[PC 3] --- D[PC 4]
 ```
 
-## 4.2 Star topology
+## 3.2 Star topology
 
 Every device connects to a central switch or hub.
 
@@ -651,7 +651,7 @@ flowchart TB
     D2 --- A4[Access switch 4]
 ```
 
-## 4.3 Ring topology
+## 3.3 Ring topology
 
 Each device connects to two neighbouring devices, forming a ring.
 
@@ -674,11 +674,11 @@ flowchart LR
 
 Two counter-rotating rings provide redundancy. Used in FDDI, SONET/SDH, and some metro Ethernet designs.
 
-## 4.4 Hybrid topology
+## 3.4 Hybrid topology
 
 A hybrid topology combines two or more topology types, such as star networks connected in a hierarchy.
 
-## 4.5 Mesh topology
+## 3.5 Mesh topology
 
 Devices or network nodes have multiple interconnections.
 
@@ -706,7 +706,7 @@ flowchart TD
 | Full mesh | Every node to every other | n(n−1)/2 | Small critical networks |
 | Partial mesh | Some nodes interconnected | Varies | Internet backbone, WAN |
 
-## 4.6 Wireless topology
+## 3.6 Wireless topology
 
 Wireless devices communicate over radio links through an access point or directly in supported peer-to-peer modes.
 
@@ -724,9 +724,9 @@ Real-world Wi-Fi networks commonly use infrastructure mode, where clients connec
 
 ---
 
-# 5. OSI Model
+# 4. OSI Model
 
-## 5.1 What is the OSI model?
+## 4.1 What is the OSI model?
 
 OSI means **Open Systems Interconnection**. It is a seven-layer reference model used to explain network communication and help organize troubleshooting.
 
@@ -749,7 +749,7 @@ flowchart TB
 - **Top to bottom:** All People Seem To Need Data Processing
 - **Bottom to top:** Please Do Not Throw Sausage Pizza Away
 
-## 5.2 Layer 7 — Application
+## 4.2 Layer 7 — Application
 
 Provides network services used by applications.
 
@@ -779,7 +779,7 @@ The browser itself is an application; HTTP or HTTPS is a protocol it may use.
 | SSH | 22 | Secure remote terminal |
 | RDP | 3389 | Remote desktop |
 
-## 5.3 Layer 6 — Presentation
+## 4.3 Layer 6 — Presentation
 
 Concerned with how data is represented and transformed.
 
@@ -796,7 +796,7 @@ In real TCP/IP systems these functions are often implemented within application 
 - **Encryption:** TLS, SSH (though TLS is often described as sitting between L4 and L7).
 - **Compression:** gzip, deflate, Brotli.
 
-## 5.4 Layer 5 — Session
+## 4.4 Layer 5 — Session
 
 Conceptually manages communication sessions:
 - Establishing a session
@@ -813,7 +813,7 @@ Authentication and authorization are not exclusively Session Layer functions; th
 - **PPTP** (Point-to-Point Tunneling Protocol)
 - **SOCKS** proxy (partially)
 
-## 5.5 Layer 4 — Transport
+## 4.5 Layer 4 — Transport
 
 Provides communication between application endpoints on different hosts.
 
@@ -833,7 +833,7 @@ TCP and UDP are major transport protocols.
 | 1024–49151 | Registered | Assigned by IANA on request |
 | 49152–65535 | Dynamic/private | Ephemeral ports |
 
-## 5.6 Layer 3 — Network
+## 4.6 Layer 3 — Network
 
 Handles logical addressing and packet forwarding across networks.
 
@@ -858,7 +858,7 @@ IPv4 and IPv6 operate at this layer.
 | BGP | Routing (path-vector) |
 | RIP | Routing (distance-vector) |
 
-## 5.7 Layer 2 — Data Link
+## 4.7 Layer 2 — Data Link
 
 Handles delivery over a local link.
 
@@ -889,7 +889,7 @@ Ethernet and Wi-Fi include data-link functions.
 | Frame Relay | Legacy WAN |
 | ATM | Legacy cell-based |
 
-## 5.8 Layer 1 — Physical
+## 4.8 Layer 1 — Physical
 
 Transmits bits using signals over a medium.
 
@@ -918,15 +918,15 @@ Examples:
 
 ---
 
-# 6. TCP/IP Model
+# 5. TCP/IP Model
 
-## 6.1 What is TCP/IP?
+## 5.1 What is TCP/IP?
 
 TCP/IP is the protocol architecture used for communication across the internet and many private networks.
 
 The classic TCP/IP model has four layers. A common teaching model separates the bottom layer into Data Link and Physical, giving five layers.
 
-## 6.2 Four-layer and five-layer versions
+## 5.2 Four-layer and five-layer versions
 
 | **Four-layer TCP/IP** | **Five-layer teaching model** |
 |---|---|
@@ -935,7 +935,7 @@ The classic TCP/IP model has four layers. A common teaching model separates the 
 | Internet | Network |
 | Network Access | Data Link + Physical |
 
-## 6.3 OSI versus TCP/IP
+## 5.3 OSI versus TCP/IP
 
 | **OSI** | **TCP/IP teaching model** |
 |---|---|
@@ -957,7 +957,7 @@ The OSI model remains useful even though practical networks use TCP/IP protocols
 | Data Link | Network Access | Ethernet, Wi-Fi, ARP |
 | Physical | Network Access | Cables, signals |
 
-## 6.4 Encapsulation and decapsulation
+## 5.4 Encapsulation and decapsulation
 
 When data is sent, each layer adds its own control information. This is **encapsulation**. The receiving device removes and interprets those headers in reverse order; this is **decapsulation**.
 
@@ -985,9 +985,9 @@ At the receiver, the sequence is reversed.
 
 ---
 
-# 7. DHCP, ARP and DNS
+# 6. DHCP, ARP and DNS
 
-## 7.1 DHCP
+## 6.1 DHCP
 
 **Dynamic Host Configuration Protocol** automatically supplies network configuration to clients.
 
@@ -1024,7 +1024,7 @@ A home router commonly runs a DHCP server.
 
 In large networks, a central DHCP server may serve multiple subnets via a **DHCP relay agent** (usually the router), which forwards DHCP messages between subnets.
 
-## 7.2 DORA process
+## 6.2 DORA process
 
 DORA describes the common four-step DHCPv4 initial lease process.
 
@@ -1051,7 +1051,7 @@ DORA is not the only DHCP message sequence; renewal and other cases can differ.
 - **T2 (87.5% of lease):** Client broadcasts to any server.
 - **Lease expiry:** Client must stop using the address.
 
-## 7.3 ARP
+## 6.3 ARP
 
 **Address Resolution Protocol** finds the MAC address associated with a local IPv4 address.
 
@@ -1099,7 +1099,7 @@ Important:
 An attacker sends fake ARP replies to associate their MAC with another host's IP, enabling MITM.
 - **Mitigation:** Dynamic ARP Inspection (DAI), static ARP entries, port security.
 
-## 7.4 DNS
+## 6.4 DNS
 
 **Domain Name System** translates domain names into IP addresses and provides other records.
 
@@ -1171,9 +1171,9 @@ DNS does not assign a device's IP address; DHCP commonly provides that configura
 
 ---
 
-# 8. TCP — Transmission Control Protocol
+# 7. TCP — Transmission Control Protocol
 
-## 8.1 What is TCP?
+## 7.1 What is TCP?
 
 TCP is a connection-oriented transport protocol that provides a reliable, ordered byte stream between endpoints, while the connection remains usable.
 
@@ -1204,7 +1204,7 @@ Typical uses include web connections (HTTP/1.1 and HTTP/2 over TCP), file transf
 | Options | 0–40 bytes | MSS, window scale, SACK, timestamps |
 | Data | Variable | Payload |
 
-## 8.2 Sequence numbers
+## 7.2 Sequence numbers
 
 TCP sequence numbers identify byte positions in the stream.
 
@@ -1223,7 +1223,7 @@ They represent byte positions, not simply packet counts.
 - SYN consumes one sequence number.
 - Each direction has its own ISN.
 
-## 8.3 Acknowledgement numbers
+## 7.3 Acknowledgement numbers
 
 TCP acknowledgements are commonly cumulative.
 
@@ -1239,7 +1239,7 @@ If the receiver has received all bytes up to 2009, it may acknowledge 2010, mean
 - Allows receiver to acknowledge non-contiguous blocks.
 - Improves recovery from multiple losses.
 
-## 8.4 TCP header length / Data Offset
+## 7.4 TCP header length / Data Offset
 
 The Data Offset field tells the receiver where the TCP payload begins.
 
@@ -1249,7 +1249,7 @@ The Data Offset field tells the receiver where the TCP payload begins.
 
 Example: Data Offset 5 means `5 × 4 = 20` bytes.
 
-## 8.5 Reserved bits
+## 7.5 Reserved bits
 
 Reserved bits are set aside for defined or future protocol use. Their interpretation depends on the TCP specification and extensions.
 
@@ -1261,7 +1261,7 @@ Reserved bits are set aside for defined or future protocol use. Their interpreta
 | CWR | Congestion window reduced (ECN) |
 | ECE | ECN-Echo (ECN negotiation) |
 
-## 8.6 TCP control flags
+## 7.6 TCP control flags
 
 | **Flag** | **Meaning** | **Purpose** |
 |---|---|---|
@@ -1314,7 +1314,7 @@ sequenceDiagram
 | TIME_WAIT | Waiting 2×MSL after final ACK |
 | CLOSED | Connection closed |
 
-## 8.7 Window size and flow control
+## 7.7 Window size and flow control
 
 The TCP receive window tells the sender how much additional data the receiver is prepared to accept.
 
@@ -1333,13 +1333,13 @@ Window scaling can extend the effective window beyond the basic 16-bit field whe
 - Option negotiated during handshake.
 - Scale factor up to 14 → window up to 2^30 bytes (~1 GB).
 
-## 8.8 Checksum
+## 7.8 Checksum
 
 The TCP checksum helps detect corruption in the TCP header and data. It also includes an IP pseudo-header in its calculation.
 
 It detects errors; it does not encrypt or authenticate the data against a malicious attacker.
 
-## 8.9 Urgent pointer and options
+## 7.9 Urgent pointer and options
 
 The Urgent Pointer is meaningful when the URG flag is set. TCP options can add capabilities such as Maximum Segment Size (MSS), window scaling, timestamps and selective acknowledgements.
 
@@ -1365,9 +1365,9 @@ The Urgent Pointer is meaningful when the URG flag is set. TCP options can add c
 
 ---
 
-# 9. UDP — User Datagram Protocol
+# 8. UDP — User Datagram Protocol
 
-## 9.1 What is UDP?
+## 8.1 What is UDP?
 
 UDP is a connectionless transport protocol. It sends datagrams without built-in acknowledgements, retransmissions or guaranteed ordering.
 
@@ -1394,7 +1394,7 @@ UDP is not automatically "bad" or unusable for reliable applications. An applica
 | QUIC (HTTP/3) | Reliability built into QUIC |
 | Streaming | Some loss acceptable |
 
-## 9.2 UDP header
+## 8.2 UDP header
 
 The UDP header has four fields, each 16 bits (2 bytes).
 
@@ -1415,7 +1415,7 @@ Total header size:
 - Covers pseudo-header + UDP header + data.
 - Weak compared to TCP (same algorithm, but no retransmission).
 
-## 9.3 TCP versus UDP
+## 8.3 TCP versus UDP
 
 | **Feature** | **TCP** | **UDP** |
 |---|---|---|
@@ -1439,9 +1439,9 @@ Total header size:
 
 ---
 
-# 10. Firewalls and Practical Windows Commands
+# 9. Firewalls and Practical Windows Commands
 
-## 10.1 What is a firewall?
+## 9.1 What is a firewall?
 
 A **firewall** monitors and controls network traffic according to security rules. It sits between zones of different trust levels or on a host.
 
@@ -1473,7 +1473,7 @@ A firewall is not complete security by itself. It should be combined with patchi
 | Cloud-native | AWS Security Groups, Azure NSG, GCP firewall rules |
 | WAF | Web Application Firewall (L7 HTTP) |
 
-## 10.2 The four firewall types
+## 9.2 The four firewall types
 
 ### i. Stateless (packet-filtering) firewall
 
@@ -1606,7 +1606,7 @@ A firewall is not complete security by itself. It should be combined with patchi
 | Third-generation | L3–L7 | Yes | Yes (protocol-aware) | WAFs, proxy firewalls |
 | NGFW | L3–L7 + identity + threat intel | Yes | Yes (DPI + IPS) | Enterprise perimeter |
 
-## 10.3 Windows PowerShell commands
+## 9.3 Windows PowerShell commands
 
 ### Display IP configuration
 
@@ -1678,9 +1678,9 @@ Displays the current ARP cache — the IP-to-MAC mappings the device has learned
 
 ---
 
-# 11. Cryptography
+# 10. Cryptography
 
-## 11.1 What is cryptography?
+## 10.1 What is cryptography?
 
 Cryptography is the use of mathematical techniques to protect information and communication.
 
@@ -1697,7 +1697,7 @@ Examples:
 - Secure file storage
 - Digital signatures
 
-## 11.2 Basic terms
+## 10.2 Basic terms
 
 | **Term** | **Meaning** |
 |---|---|
@@ -1716,7 +1716,7 @@ flowchart LR
     D --> R[Recovered plaintext]
 ```
 
-## 11.3 Symmetric encryption
+## 10.3 Symmetric encryption
 
 Symmetric encryption uses the same secret key (or a directly related shared secret) for encryption and decryption.
 
@@ -1775,7 +1775,7 @@ AES has 128-, 192- and 256-bit key sizes.
 | GCM | AEAD (encryption + authentication); recommended |
 | ChaCha20-Poly1305 | AEAD; fast in software |
 
-## 11.4 Diffie–Hellman key agreement
+## 10.4 Diffie–Hellman key agreement
 
 Diffie–Hellman allows two parties to establish a shared secret over a channel where an observer may see the exchanged public values.
 
@@ -1795,7 +1795,7 @@ Elliptic-curve Diffie–Hellman Ephemeral — used in TLS 1.3.
 - Smaller keys for same security.
 - Ephemeral = new key per session (forward secrecy).
 
-## 11.5 Asymmetric encryption
+## 10.5 Asymmetric encryption
 
 Asymmetric cryptography uses a mathematically related key pair:
 - **Public key:** Can be shared.
@@ -1828,7 +1828,7 @@ Important: Digital signatures are a different use of asymmetric cryptography. A 
 | DSA | Discrete log | Legacy |
 | EdDSA (Ed25519) | Twisted Edwards curve | Modern, fast, secure |
 
-## 11.6 Symmetric versus asymmetric
+## 10.6 Symmetric versus asymmetric
 
 | **Symmetric** | **Asymmetric** |
 |---|---|
@@ -1839,7 +1839,7 @@ Important: Digital signatures are a different use of asymmetric cryptography. A 
 
 Modern secure protocols commonly combine both. For example, HTTPS uses authentication and key-establishment mechanisms, then efficient symmetric authenticated encryption for application data.
 
-## 11.7 Algorithms mentioned in the video
+## 10.7 Algorithms mentioned in the video
 
 | **Algorithm** | **Type** | **Modern context** |
 |---|---|---|
@@ -1863,9 +1863,9 @@ Modern secure protocols commonly combine both. For example, HTTPS uses authentic
 
 ---
 
-# 12. Conceptual Connections — How Everything Works Together
+# 11. Conceptual Connections — How Everything Works Together
 
-## 12.1 How the concepts link
+## 11.1 How the concepts link
 
 | Concept | Connects to | Because... |
 |---|---|---|
@@ -1877,7 +1877,7 @@ Modern secure protocols commonly combine both. For example, HTTPS uses authentic
 | Firewall | TCP/UDP, IP, ports | Rules match on L3/L4 (and L7 in NGFW) |
 | Cryptography | TLS/HTTPS, TCP | TLS runs above TCP to protect application data |
 
-## 12.2 Opening a website — end to end
+## 11.2 Opening a website — end to end
 
 Imagine you type `https://example.com` into a laptop browser.
 
@@ -1912,7 +1912,7 @@ The exact order and protocols depend on caching, network configuration, browser 
 
 ---
 
-# 13. Critical Analysis and Technical Clarifications
+# 12. Critical Analysis and Technical Clarifications
 
 The video is a useful beginner overview. Some explanations are simplified for teaching. Keep these corrections in mind.
 
@@ -1938,7 +1938,7 @@ The video is a useful beginner overview. Some explanations are simplified for te
 
 ---
 
-# 14. Common Mistakes and Misconceptions
+# 13. Common Mistakes and Misconceptions
 
 | **Misconception** | **Correct understanding** |
 |---|---|
@@ -1957,7 +1957,7 @@ The video is a useful beginner overview. Some explanations are simplified for te
 
 ---
 
-# 15. Quick Revision Sheet
+# 14. Quick Revision Sheet
 
 ## Important definitions
 
@@ -2057,7 +2057,7 @@ arp -a
 
 ---
 
-# 16. Ten Most Important Takeaways
+# 15. Ten Most Important Takeaways
 
 1. Networking enables connected devices to communicate and share resources.
 2. Packets divide information into manageable units for transmission.
@@ -2072,26 +2072,26 @@ arp -a
 
 ---
 
-# 17. Practical Exercises
+# 16. Practical Exercises
 
 | # | Exercise | What it tests |
 |---|---|---|
-| 1 | Run `ipconfig /all` and identify: your IP, MAC, gateway, DNS server | Sections 2.3, 2.7, 7.1 |
-| 2 | Run `Test-NetConnection google.com -Port 443` — what does `TcpTestSucceeded: True` prove? | Sections 8, 10.3 |
-| 3 | Run `Resolve-DnsName google.com -Type A` and `-Type AAAA` — compare outputs | Section 7.4 |
-| 4 | Run `arp -a` and match IPs to MACs | Section 7.3 |
-| 5 | Open Wireshark, capture a DHCP renewal — identify DISCOVER/OFFER/REQUEST/ACK | Section 7.2 |
-| 6 | In Wireshark, capture a TCP handshake — identify SYN, SYN-ACK, ACK and the flags | Section 8.6 |
-| 7 | Capture a DNS query — is it UDP or TCP? Why? | Sections 7.4, 9.1 |
-| 8 | Draw the encapsulation of an HTTP request: data → TCP segment → IP packet → Ethernet frame → bits | Section 6.4 |
-| 9 | Explain why a stateless firewall would block return traffic but a stateful one would not | Section 10.2 |
-| 10 | Trace `https://example.com` through every layer of the OSI model | Section 12 |
+| 1 | Run `ipconfig /all` and identify: your IP, MAC, gateway, DNS server | Sections 1.3, 1.7, 6.1 |
+| 2 | Run `Test-NetConnection google.com -Port 443` — what does `TcpTestSucceeded: True` prove? | Sections 7, 9.3 |
+| 3 | Run `Resolve-DnsName google.com -Type A` and `-Type AAAA` — compare outputs | Section 6.4 |
+| 4 | Run `arp -a` and match IPs to MACs | Section 6.3 |
+| 5 | Open Wireshark, capture a DHCP renewal — identify DISCOVER/OFFER/REQUEST/ACK | Section 6.2 |
+| 6 | In Wireshark, capture a TCP handshake — identify SYN, SYN-ACK, ACK and the flags | Section 7.6 |
+| 7 | Capture a DNS query — is it UDP or TCP? Why? | Sections 6.4, 8.1 |
+| 8 | Draw the encapsulation of an HTTP request: data → TCP segment → IP packet → Ethernet frame → bits | Section 5.4 |
+| 9 | Explain why a stateless firewall would block return traffic but a stateful one would not | Section 9.2 |
+| 10 | Trace `https://example.com` through every layer of the OSI model | Section 11 |
 
 ---
 
-# 18. Subnetting and CIDR
+# 17. Subnetting and CIDR
 
-## 18.1 Why subnetting matters
+## 17.1 Why subnetting matters
 
 Subnetting divides a large IP network into smaller logical networks. It improves:
 - **Security** — separate departments or zones.
@@ -2099,7 +2099,7 @@ Subnetting divides a large IP network into smaller logical networks. It improves
 - **Manageability** — organized addressing.
 - **Efficiency** — uses address space more carefully.
 
-## 18.2 Key terms
+## 17.2 Key terms
 
 | Term | Meaning |
 |---|---|
@@ -2109,7 +2109,7 @@ Subnetting divides a large IP network into smaller logical networks. It improves
 | CIDR notation | `/n` = number of network bits (e.g., `/24`) |
 | Usable hosts | 2^(host bits) − 2 |
 
-## 18.3 Common CIDR blocks
+## 17.3 Common CIDR blocks
 
 | CIDR | Subnet mask | Total addresses | Usable hosts |
 |---|---|---|---|
@@ -2123,7 +2123,7 @@ Subnetting divides a large IP network into smaller logical networks. It improves
 | /31 | 255.255.255.254 | 2 | 2 (point-to-point) |
 | /32 | 255.255.255.255 | 1 | 1 (host route) |
 
-## 18.4 Worked example: 192.168.1.0/26
+## 17.4 Worked example: 192.168.1.0/26
 
 - Network bits: 26, host bits: 6
 - Total addresses: 2^6 = 64
@@ -2134,7 +2134,7 @@ Subnetting divides a large IP network into smaller logical networks. It improves
 - Broadcast: 192.168.1.63
 - Next subnet starts at: 192.168.1.64
 
-## 18.5 Private IP ranges (RFC 1918)
+## 17.5 Private IP ranges (RFC 1918)
 
 | Range | CIDR | Class |
 |---|---|---|
@@ -2144,7 +2144,7 @@ Subnetting divides a large IP network into smaller logical networks. It improves
 
 Private addresses are not routable on the public internet; NAT translates them.
 
-## 18.6 Practice problems
+## 17.6 Practice problems
 
 1. How many usable hosts in a /27? → **30**
 2. What is the broadcast address of 10.0.0.0/22? → **10.0.3.255**
@@ -2152,9 +2152,9 @@ Private addresses are not routable on the public internet; NAT translates them.
 
 ---
 
-# 19. VLANs and Trunking
+# 18. VLANs and Trunking
 
-## 19.1 What is a VLAN?
+## 18.1 What is a VLAN?
 
 A **VLAN (Virtual Local Area Network)** logically segments a physical switch into multiple separate broadcast domains.
 
@@ -2164,21 +2164,21 @@ Benefits:
 - **Flexibility** — group users by function, not location.
 - **Cost** — no extra hardware needed for segmentation.
 
-## 19.2 Access ports vs trunk ports
+## 18.2 Access ports vs trunk ports
 
 | Port type | Purpose | Carries |
 |---|---|---|
 | Access port | Connects an end device (PC, printer) | One VLAN, untagged frames |
 | Trunk port | Connects switches or switch-to-router | Multiple VLANs, tagged frames (802.1Q) |
 
-## 19.3 802.1Q tagging
+## 18.3 802.1Q tagging
 
 A 4-byte tag is inserted into the Ethernet frame:
 - **VLAN ID:** 12 bits (1–4094 usable)
 - **Priority:** 3 bits (QoS)
 - **TPID:** 0x8100 (identifies the tag)
 
-## 19.4 Inter-VLAN routing
+## 18.4 Inter-VLAN routing
 
 Devices in different VLANs cannot communicate directly at Layer 2. Options:
 1. **Router-on-a-stick** — one router interface with sub-interfaces per VLAN.
@@ -2193,7 +2193,7 @@ flowchart LR
     SW ---|Access VLAN 30| PC3[Guest PC]
 ```
 
-## 19.5 Common VLAN mistakes
+## 18.5 Common VLAN mistakes
 
 - Forgetting to allow a VLAN on the trunk (`switchport trunk allowed vlan`).
 - Native VLAN mismatch between switches.
@@ -2202,21 +2202,21 @@ flowchart LR
 
 ---
 
-# 20. Routing Protocols
+# 19. Routing Protocols
 
-## 20.1 Static vs dynamic routing
+## 19.1 Static vs dynamic routing
 
 | Type | How it works | Pros | Cons |
 |---|---|---|---|
 | Static | Manually configured routes | Simple, predictable, no overhead | Doesn't adapt to failures; doesn't scale |
 | Dynamic | Routers exchange routes automatically | Adapts to changes, scales | More complex, uses CPU/bandwidth |
 
-## 20.2 Interior vs exterior protocols
+## 19.2 Interior vs exterior protocols
 
 - **IGP (Interior Gateway Protocol):** Within one autonomous system (AS). Examples: OSPF, EIGRP, RIP.
 - **EGP (Exterior Gateway Protocol):** Between autonomous systems. Example: BGP.
 
-## 20.3 OSPF (Open Shortest Path First)
+## 19.3 OSPF (Open Shortest Path First)
 
 - **Type:** Link-state IGP.
 - **Metric:** Cost (based on bandwidth).
@@ -2228,7 +2228,7 @@ flowchart LR
 - **Strengths:** Fast convergence, scalable, vendor-neutral.
 - **Weaknesses:** Complex to configure and troubleshoot.
 
-## 20.4 BGP (Border Gateway Protocol)
+## 19.4 BGP (Border Gateway Protocol)
 
 - **Type:** Path-vector EGP — the routing protocol of the internet.
 - **Metric:** Path attributes (AS_PATH, LOCAL_PREF, MED, etc.).
@@ -2239,14 +2239,14 @@ flowchart LR
 - **Strengths:** Scales to the entire internet, policy-based routing.
 - **Weaknesses:** Slow convergence, complex, misconfigurations have global impact.
 
-## 20.5 Route selection order (simplified)
+## 19.5 Route selection order (simplified)
 
 1. Longest prefix match (most specific route wins).
 2. Administrative distance (trustworthiness of source).
 3. Metric (cost of the path).
 4. For BGP: attribute comparison (weight → LOCAL_PREF → AS_PATH length → ...).
 
-## 20.6 Useful routing commands (Cisco-style)
+## 19.6 Useful routing commands (Cisco-style)
 
 ```text
 show ip route
@@ -2257,15 +2257,15 @@ traceroute 8.8.8.8
 
 ---
 
-# 21. TLS/HTTPS Deep-Dive
+# 20. TLS/HTTPS Deep-Dive
 
-## 21.1 What TLS provides
+## 20.1 What TLS provides
 
 - **Confidentiality** — encryption (symmetric, e.g., AES-GCM).
 - **Integrity** — MAC/AEAD detects tampering.
 - **Authentication** — certificates prove server identity (and optionally client).
 
-## 21.2 TLS 1.3 handshake (simplified)
+## 20.2 TLS 1.3 handshake (simplified)
 
 ```mermaid
 sequenceDiagram
@@ -2279,7 +2279,7 @@ sequenceDiagram
 
 TLS 1.3 reduces round trips (1-RTT, or 0-RTT with resumption) compared with TLS 1.2 (2-RTT).
 
-## 21.3 Certificates and trust
+## 20.3 Certificates and trust
 
 - A **certificate** binds a public key to an identity (domain name).
 - Issued by a **Certificate Authority (CA)**.
@@ -2287,14 +2287,14 @@ TLS 1.3 reduces round trips (1-RTT, or 0-RTT with resumption) compared with TLS 
 - **Chain of trust:** Root CA → Intermediate CA → Server certificate.
 - **Validation checks:** signature, expiry, hostname match, revocation (CRL/OCSP).
 
-## 21.4 Why HTTPS uses both asymmetric and symmetric crypto
+## 20.4 Why HTTPS uses both asymmetric and symmetric crypto
 
 1. **Asymmetric** (e.g., ECDHE, RSA) — authenticate the server and establish a shared secret.
 2. **Symmetric** (e.g., AES-GCM, ChaCha20-Poly1305) — encrypt the actual data (fast, efficient).
 
 This hybrid approach gives both security and performance.
 
-## 21.5 Common TLS issues
+## 20.5 Common TLS issues
 
 | Issue | Symptom | Fix |
 |---|---|---|
@@ -2304,7 +2304,7 @@ This hybrid approach gives both security and performance.
 | Weak cipher | Fails compliance scan | Disable old ciphers (RC4, 3DES) |
 | Missing intermediate | Chain incomplete on some clients | Serve full chain |
 
-## 21.6 Useful tools
+## 20.6 Useful tools
 
 ```bash
 openssl s_client -connect example.com:443 -servername example.com
@@ -2313,22 +2313,22 @@ curl -vI https://example.com
 
 ---
 
-# 22. IPv6 Essentials
+# 21. IPv6 Essentials
 
-## 22.1 Why IPv6?
+## 21.1 Why IPv6?
 
 - IPv4 has ~4.3 billion addresses — exhausted.
 - IPv6 has 2^128 addresses (≈340 undecillion).
 - Simpler header, built-in autoconfiguration, no NAT required (though NAT66 exists).
 
-## 22.2 Address format
+## 21.2 Address format
 
 - 128 bits, written as 8 groups of 4 hex digits: `2001:0db8:0000:0000:0000:0000:0000:0001`
 - Compression rules:
   - Leading zeros in a group can be omitted: `2001:db8:0:0:0:0:0:1`
   - One run of all-zero groups can be replaced by `::` (only once): `2001:db8::1`
 
-## 22.3 Address types
+## 21.3 Address types
 
 | Type | Prefix | Purpose |
 |---|---|---|
@@ -2338,7 +2338,7 @@ curl -vI https://example.com
 | Multicast | ff00::/8 | One-to-many |
 | Loopback | ::1/128 | Localhost |
 
-## 22.4 Key differences from IPv4
+## 21.4 Key differences from IPv4
 
 | Feature | IPv4 | IPv6 |
 |---|---|---|
@@ -2350,7 +2350,7 @@ curl -vI https://example.com
 | NAT | Common | Not required (but possible) |
 | Fragmentation | Routers can fragment | Only source fragments |
 
-## 22.5 Neighbor Discovery (NDP)
+## 21.5 Neighbor Discovery (NDP)
 
 NDP replaces ARP and provides:
 - **Router Solicitation/Advertisement** — find routers.
@@ -2360,7 +2360,7 @@ NDP replaces ARP and provides:
 
 NDP uses ICMPv6 (types 133–137).
 
-## 22.6 SLAAC (Stateless Address Autoconfiguration)
+## 21.6 SLAAC (Stateless Address Autoconfiguration)
 
 1. Host generates a link-local address.
 2. Performs DAD.
@@ -2372,15 +2372,15 @@ No DHCP server required (though DHCPv6 can supply DNS and other options).
 
 ---
 
-# 23. Wireshark Lab Guide
+# 22. Wireshark Lab Guide
 
-## 23.1 Setup
+## 22.1 Setup
 
 1. Install Wireshark from wireshark.org.
 2. Select the correct interface (Wi-Fi or Ethernet).
 3. Start capture; apply a display filter to focus.
 
-## 23.2 Essential display filters
+## 22.2 Essential display filters
 
 | Filter | Shows |
 |---|---|
@@ -2395,41 +2395,41 @@ No DHCP server required (though DHCPv6 can supply DNS and other options).
 | `tls.handshake` | TLS handshake messages |
 | `http.request` | HTTP requests |
 
-## 23.3 Lab 1 — Capture a TCP handshake
+## 22.3 Lab 1 — Capture a TCP handshake
 
 1. Filter: `tcp.port == 443 && tcp.flags.syn == 1`
 2. Open a website.
 3. Observe SYN → SYN-ACK → ACK.
 4. Note the sequence numbers and flags.
 
-## 23.4 Lab 2 — Capture DNS
+## 22.4 Lab 2 — Capture DNS
 
 1. Filter: `dns`
 2. Run `nslookup example.com`.
 3. Observe the query and response.
 4. Check whether it used UDP (port 53) or TCP.
 
-## 23.5 Lab 3 — Capture DHCP
+## 22.5 Lab 3 — Capture DHCP
 
 1. Filter: `dhcp`
 2. Disconnect/reconnect Wi-Fi (or run `ipconfig /release` then `/renew`).
 3. Identify DISCOVER, OFFER, REQUEST, ACK.
 4. Note the offered IP, gateway, DNS.
 
-## 23.6 Lab 4 — Capture ARP
+## 22.6 Lab 4 — Capture ARP
 
 1. Filter: `arp`
 2. Run `arp -d *` (clear cache) then ping a local device.
 3. Observe the ARP request (broadcast) and reply (unicast).
 
-## 23.7 Lab 5 — Capture TLS handshake
+## 22.7 Lab 5 — Capture TLS handshake
 
 1. Filter: `tls.handshake`
 2. Visit an HTTPS site.
 3. Identify ClientHello, ServerHello, Certificate, Finished.
 4. Note the TLS version and cipher suite.
 
-## 23.8 Lab 6 — Analyze a slow connection
+## 22.8 Lab 6 — Analyze a slow connection
 
 1. Capture while loading a page.
 2. Look for retransmissions: `tcp.analysis.retransmission`.
@@ -2438,9 +2438,9 @@ No DHCP server required (though DHCPv6 can supply DNS and other options).
 
 ---
 
-# 24. Network Security Fundamentals
+# 23. Network Security Fundamentals
 
-## 24.1 Defense in depth
+## 23.1 Defense in depth
 
 No single control is enough. Layer them:
 
@@ -2454,7 +2454,7 @@ No single control is enough. Layer them:
 | Monitoring | SIEM, logs, alerts |
 | People | Training, phishing awareness |
 
-## 24.2 Common attack types
+## 23.2 Common attack types
 
 | Attack | Description | Mitigation |
 |---|---|---|
@@ -2468,21 +2468,21 @@ No single control is enough. Layer them:
 | Ransomware | Encrypt files, demand payment | Backups, patching, EDR, segmentation |
 | Zero-day | Unknown vulnerability | Defense in depth, threat intel, sandboxing |
 
-## 24.3 VPN basics
+## 23.3 VPN basics
 
 - **Site-to-site VPN** — connects two networks (e.g., branch to HQ).
 - **Remote-access VPN** — connects a user to a network.
 - **Protocols:** IPsec (L3), TLS-based (OpenVPN, WireGuard), SSL VPN.
 - **Key concepts:** tunnel, encryption, authentication, IKE (key exchange).
 
-## 24.4 Zero trust
+## 23.4 Zero trust
 
 Principle: **never trust, always verify**.
 - No implicit trust based on network location.
 - Every request authenticated and authorized.
 - Micro-segmentation, least privilege, continuous monitoring.
 
-## 24.5 Security best practices
+## 23.5 Security best practices
 
 - Patch promptly.
 - Use MFA everywhere.
@@ -2495,16 +2495,16 @@ Principle: **never trust, always verify**.
 
 ---
 
-# 25. Cloud Networking Basics
+# 24. Cloud Networking Basics
 
-## 25.1 What changes in the cloud
+## 24.1 What changes in the cloud
 
 - No physical switches/routers you can touch — logical constructs.
 - Networking is software-defined (SDN).
 - Security groups and NACLs replace some firewall roles.
 - Elasticity — resources scale up/down.
 
-## 25.2 Key cloud networking concepts
+## 24.2 Key cloud networking concepts
 
 | Concept | AWS | Azure | GCP |
 |---|---|---|---|
@@ -2517,7 +2517,7 @@ Principle: **never trust, always verify**.
 | VPN | Site-to-Site VPN | VPN Gateway | Cloud VPN |
 | Private connection | Direct Connect | ExpressRoute | Interconnect |
 
-## 25.3 VPC design basics
+## 24.3 VPC design basics
 
 - **CIDR block** — e.g., 10.0.0.0/16.
 - **Public subnet** — has route to internet gateway.
@@ -2526,7 +2526,7 @@ Principle: **never trust, always verify**.
 - **Security groups** — stateful, instance-level.
 - **NACLs** — stateless, subnet-level.
 
-## 25.4 Common cloud networking patterns
+## 24.4 Common cloud networking patterns
 
 ```mermaid
 flowchart TB
@@ -2539,7 +2539,7 @@ flowchart TB
     App --- DB[(Database in Private Subnet)]
 ```
 
-## 25.5 Cloud security considerations
+## 24.5 Cloud security considerations
 
 - Least-privilege security groups.
 - No public S3 buckets (unless intentional).
@@ -2550,9 +2550,9 @@ flowchart TB
 
 ---
 
-# 26. Interview Questions and Answers
+# 25. Interview Questions and Answers
 
-## 26.1 Beginner
+## 25.1 Beginner
 
 **Q1: What is the difference between TCP and UDP?**
 A: TCP is connection-oriented, reliable, ordered, with retransmission and flow control (20+ byte header). UDP is connectionless, unreliable, unordered, low-overhead (8-byte header), used for real-time or simple query traffic.
@@ -2569,7 +2569,7 @@ A: A 7-layer reference model: Physical, Data Link, Network, Transport, Session, 
 **Q5: What is DHCP and what does DORA stand for?**
 A: Dynamic Host Configuration Protocol — automatically assigns IP configuration. DORA = Discover, Offer, Request, Acknowledge.
 
-## 26.2 Intermediate
+## 25.2 Intermediate
 
 **Q6: What is the difference between a stateful and stateless firewall?**
 A: Stateful tracks connection state and allows return traffic automatically. Stateless filters each packet independently; return traffic must be explicitly allowed.
@@ -2586,7 +2586,7 @@ A: SYN → SYN-ACK → ACK. It synchronizes sequence numbers and establishes con
 **Q10: What is a VLAN and why use one?**
 A: A logical segmentation of a switch into separate broadcast domains. Improves security, performance, and flexibility.
 
-## 26.3 Advanced
+## 25.3 Advanced
 
 **Q11: How does OSPF converge?**
 A: Routers exchange LSAs, build a link-state database, run SPF (Dijkstra), and install best routes. Hello packets maintain neighbours; failures trigger new LSAs and reconvergence.
@@ -2603,7 +2603,7 @@ A: Border Gateway Protocol — the routing protocol of the internet. It exchange
 **Q15: How would you troubleshoot "the internet is slow"?**
 A: Check local link (`ipconfig`, `ping` gateway), DNS (`nslookup`), path (`traceroute`), packet loss/latency (Wireshark, `mtr`), then ISP/upstream. Compare wired vs wireless, test different destinations.
 
-## 26.4 Scenario-based
+## 25.4 Scenario-based
 
 **Q16: A user can ping 8.8.8.8 but cannot load websites. What's wrong?**
 A: Likely DNS. Ping by IP works; name resolution fails. Check DNS settings (`ipconfig /all`, `nslookup`), firewall blocking UDP/53, or DNS server outage.
@@ -2622,7 +2622,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 
 ---
 
-# 27. Flashcards (Q&A Format)
+# 26. Flashcards (Q&A Format)
 
 | # | Front | Back |
 |---|---|---|
@@ -2669,9 +2669,9 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 
 ---
 
-# 28. Port Numbers Reference
+# 27. Port Numbers Reference
 
-## 28.1 Well-known ports (0–1023)
+## 27.1 Well-known ports (0–1023)
 
 | Port | Protocol | Service |
 |---|---|---|
@@ -2695,7 +2695,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | 993 | TCP | IMAPS |
 | 995 | TCP | POP3S |
 
-## 28.2 Registered ports (1024–49151) — selected
+## 27.2 Registered ports (1024–49151) — selected
 
 | Port | Protocol | Service |
 |---|---|---|
@@ -2712,7 +2712,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | 8443 | TCP | HTTPS alternate |
 | 9200 | TCP | Elasticsearch |
 
-## 28.3 Ephemeral ports (49152–65535)
+## 27.3 Ephemeral ports (49152–65535)
 
 - Used by clients as source ports.
 - OS chooses from this range.
@@ -2720,9 +2720,9 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 
 ---
 
-# 29. Cable Types and Connectors
+# 28. Cable Types and Connectors
 
-## 29.1 Copper Ethernet cables
+## 28.1 Copper Ethernet cables
 
 | Category | Max speed | Max distance | Shielding |
 |---|---|---|---|
@@ -2734,7 +2734,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | Cat7 | 10 Gbps | 100 m | S/FTP |
 | Cat8 | 40 Gbps | 30 m | S/FTP |
 
-## 29.2 Connectors
+## 28.2 Connectors
 
 | Connector | Used for |
 |---|---|
@@ -2747,7 +2747,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | F-type | Cable TV/coax |
 | SFP/SFP+ | Fiber/copper transceiver |
 
-## 29.3 Fiber optic
+## 28.3 Fiber optic
 
 | Type | Core | Distance | Source |
 |---|---|---|---|
@@ -2757,7 +2757,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 **Advantages:** Immune to EMI, long distance, high bandwidth.
 **Disadvantages:** Fragile, expensive, specialized tools.
 
-## 29.4 Straight-through vs crossover
+## 28.4 Straight-through vs crossover
 
 | Cable | Use |
 |---|---|
@@ -2767,9 +2767,9 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 
 ---
 
-# 30. Network Troubleshooting Methodology
+# 29. Network Troubleshooting Methodology
 
-## 30.1 Structured approach
+## 29.1 Structured approach
 
 1. **Identify the problem** — gather symptoms, ask users.
 2. **Establish a theory** — likely causes based on symptoms.
@@ -2778,7 +2778,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 5. **Verify full functionality** — and implement preventive measures.
 6. **Document** — findings, actions, outcomes.
 
-## 30.2 OSI-model troubleshooting
+## 29.2 OSI-model troubleshooting
 
 | Layer | Check |
 |---|---|
@@ -2788,7 +2788,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | L4 Transport | Port open? Firewall blocking? |
 | L5–7 Application | Service running? DNS resolving? Cert valid? |
 
-## 30.3 Common symptoms and causes
+## 29.3 Common symptoms and causes
 
 | Symptom | Likely cause |
 |---|---|
@@ -2801,7 +2801,7 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | Certificate errors | Expired/mismatched cert, clock skew |
 | 169.254.x.x address | DHCP failure (APIPA) |
 
-## 30.4 Useful tools
+## 29.4 Useful tools
 
 | Tool | Purpose |
 |---|---|
@@ -2818,9 +2818,9 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 
 ---
 
-# 31. Network Performance Metrics
+# 30. Network Performance Metrics
 
-## 31.1 Key metrics
+## 30.1 Key metrics
 
 | Metric | Meaning | Typical target |
 |---|---|---|
@@ -2832,14 +2832,14 @@ A: Traffic volume anomalies, connection counts, SYN flood indicators, upstream l
 | RTT | Round-trip time | Varies |
 | Goodput | Useful data rate (excludes overhead) | — |
 
-## 31.2 Bandwidth-delay product (BDP)
+## 30.2 Bandwidth-delay product (BDP)
 
 BDP = Bandwidth × RTT
 - Determines how much data can be "in flight."
 - TCP window must be ≥ BDP for full throughput.
 - Example: 1 Gbps × 50 ms = 50 Mbps × 0.05 s = 6.25 MB in flight.
 
-## 31.3 QoS (Quality of Service)
+## 30.3 QoS (Quality of Service)
 
 Prioritizes traffic:
 - **Classification** — identify traffic (DSCP, ports).
@@ -2857,7 +2857,7 @@ Prioritizes traffic:
 | AF21 | 18 | Transactional |
 | BE | 0 | Best effort |
 
-## 31.4 Measuring performance
+## 30.4 Measuring performance
 
 ```bash
 # Throughput
@@ -2873,9 +2873,9 @@ ping -c 100 host
 
 ---
 
-# 32. Wireless Networking Deep-Dive
+# 31. Wireless Networking Deep-Dive
 
-## 32.1 Wi-Fi standards
+## 31.1 Wi-Fi standards
 
 | Standard | Marketing name | Band | Max speed |
 |---|---|---|---|
@@ -2886,7 +2886,7 @@ ping -c 100 host
 | 802.11ax | Wi-Fi 6/6E | 2.4/5/6 GHz | 9.6 Gbps |
 | 802.11be | Wi-Fi 7 | 2.4/5/6 GHz | 46 Gbps |
 
-## 32.2 Frequency bands
+## 31.2 Frequency bands
 
 | Band | Channels | Pros | Cons |
 |---|---|---|---|
@@ -2894,7 +2894,7 @@ ping -c 100 host
 | 5 GHz | Many | Faster, less congested | Shorter range |
 | 6 GHz | Many (Wi-Fi 6E) | Fastest, cleanest | Shortest range |
 
-## 32.3 Channel width
+## 31.3 Channel width
 
 | Width | Throughput | Interference risk |
 |---|---|---|
@@ -2903,7 +2903,7 @@ ping -c 100 host
 | 80 MHz | 4× | High |
 | 160 MHz | 8× | Very high |
 
-## 32.4 Security
+## 31.4 Security
 
 | Protocol | Status |
 |---|---|
@@ -2913,7 +2913,7 @@ ping -c 100 host
 | WPA3 | Recommended; SAE, forward secrecy |
 | WPA3-Enterprise | 192-bit mode for sensitive networks |
 
-## 32.5 Wi-Fi troubleshooting
+## 31.5 Wi-Fi troubleshooting
 
 | Symptom | Possible cause |
 |---|---|
@@ -2923,7 +2923,7 @@ ping -c 100 host
 | High latency | Congestion, airtime fairness |
 | One device slow | Legacy device, low rate, bad driver |
 
-## 32.6 Site survey
+## 31.6 Site survey
 
 - **Passive survey:** Listen to APs, measure coverage.
 - **Active survey:** Associate and measure throughput.
@@ -2931,9 +2931,9 @@ ping -c 100 host
 
 ---
 
-# 33. Network Documentation and Diagrams
+# 32. Network Documentation and Diagrams
 
-## 33.1 Why document
+## 32.1 Why document
 
 - Troubleshooting faster.
 - Onboarding new staff.
@@ -2941,7 +2941,7 @@ ping -c 100 host
 - Compliance/audit.
 - Capacity planning.
 
-## 33.2 What to document
+## 32.2 What to document
 
 | Item | Details |
 |---|---|
@@ -2954,7 +2954,7 @@ ping -c 100 host
 | Change log | What, when, why, who |
 | Backups | Config backups, schedules |
 
-## 33.3 Diagram types
+## 32.3 Diagram types
 
 | Diagram | Purpose |
 |---|---|
@@ -2965,7 +2965,7 @@ ping -c 100 host
 | Flow diagram | Traffic paths |
 | Security zones | Trust boundaries, firewalls |
 
-## 33.4 Tools
+## 32.4 Tools
 
 - **draw.io / diagrams.net** — free, web-based.
 - **Lucidchart** — collaborative.
@@ -2975,9 +2975,9 @@ ping -c 100 host
 
 ---
 
-# 34. Command-Line Cheat Sheet
+# 33. Command-Line Cheat Sheet
 
-## 34.1 Windows
+## 33.1 Windows
 
 ```cmd
 ipconfig /all              :: full IP config
@@ -3007,7 +3007,7 @@ Resolve-DnsName host
 Get-NetTCPConnection
 ```
 
-## 34.2 Linux
+## 33.2 Linux
 
 ```bash
 ip addr                    # IP addresses
@@ -3029,7 +3029,7 @@ curl -v https://host       # HTTP test
 openssl s_client -connect host:443
 ```
 
-## 34.3 macOS
+## 33.3 macOS
 
 ```bash
 ifconfig                   # interface config
@@ -3046,18 +3046,18 @@ lsof -i -P -n              # connections
 
 ---
 
-# 35. Study Plan and Revision Schedule
+# 34. Study Plan and Revision Schedule
 
-## 35.1 4-week plan
+## 34.1 4-week plan
 
 | Week | Focus | Daily time | Milestone |
 |---|---|---|---|
-| 1 | Sections 2–6 (foundations, devices, topologies, OSI, TCP/IP) | 1 h | Draw OSI + TCP/IP from memory |
-| 2 | Sections 7–9 (DHCP, ARP, DNS, TCP, UDP) | 1 h | Explain DORA, handshake, TCP vs UDP |
-| 3 | Sections 10–12 + 18–20 (firewalls, crypto, subnetting, VLANs, routing) | 1.5 h | Subnet a /24 into /26s; explain firewall types |
-| 4 | Sections 21–25 + review (TLS, IPv6, Wireshark, security, cloud) | 1.5 h | Complete 3 Wireshark labs; pass flashcard quiz |
+| 1 | Sections 1–5 (foundations, devices, topologies, OSI, TCP/IP) | 1 h | Draw OSI + TCP/IP from memory |
+| 2 | Sections 6–8 (DHCP, ARP, DNS, TCP, UDP) | 1 h | Explain DORA, handshake, TCP vs UDP |
+| 3 | Sections 9–11 + 17–19 (firewalls, crypto, subnetting, VLANs, routing) | 1.5 h | Subnet a /24 into /26s; explain firewall types |
+| 4 | Sections 20–24 + review (TLS, IPv6, Wireshark, security, cloud) | 1.5 h | Complete 3 Wireshark labs; pass flashcard quiz |
 
-## 35.2 Spaced repetition
+## 34.2 Spaced repetition
 
 - **Day 1:** Learn.
 - **Day 2:** Review flashcards.
@@ -3066,16 +3066,16 @@ lsof -i -P -n              # connections
 - **Day 14:** Review + hands-on lab.
 - **Day 30:** Review + mock interview.
 
-## 35.3 Active recall techniques
+## 34.3 Active recall techniques
 
-- **Flashcards** — front/back (Section 27).
+- **Flashcards** — front/back (Section 26).
 - **Feynman technique** — explain in simple terms.
 - **Draw from memory** — OSI, handshake, DORA, subnetting.
 - **Teach back** — explain to a peer or rubber duck.
 - **Practice problems** — subnetting, troubleshooting scenarios.
 - **Labs** — Wireshark, command-line, home lab.
 
-## 35.4 Mock interview schedule
+## 34.4 Mock interview schedule
 
 - Week 2: Beginner questions (Q1–Q5).
 - Week 3: Intermediate (Q6–Q10).
@@ -3083,7 +3083,7 @@ lsof -i -P -n              # connections
 
 ---
 
-# 36. What to Learn Next
+# 35. What to Learn Next
 
 After mastering this file, continue with:
 
@@ -3099,4 +3099,3 @@ After mastering this file, continue with:
 10. **Real-world projects** — monitor a home network, set up a VPN, segment a lab with VLANs.
 
 ---
-```

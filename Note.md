@@ -1,4 +1,4 @@
-# Computer Networking - Complete Beginner-Friendly Video Notes (Ultra-Expanded Edition with Advanced Topics, Deep Dives, and Study Aids)
+# Computer Networking - Complete Beginner-Friendly Notes (Ultra-Expanded Edition with Advanced Topics, Deep Dives, and Study Aids)
 
 > **How to use this file:** Read the explanations in order. Mermaid diagrams are included as visual illustrations; they render in many Markdown viewers, including GitHub. If your Markdown app does not render Mermaid, use the code blocks as flowchart descriptions.
 

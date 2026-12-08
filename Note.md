@@ -1,7 +1,5 @@
 # Computer Networking - Complete Beginner-Friendly Video Notes (Ultra-Expanded Edition with Advanced Topics, Deep Dives, and Study Aids)
 
-> **Coverage:** These notes follow the supplied video transcript in its original sequence, from the networking introduction through cryptography and encryption algorithms (approximately 00:00–4:28:49), with added technical clarifications, expanded firewall coverage, practical exercises, advanced follow-on topics, deep dives, interview questions, flashcards, and study aids.
->
 > **How to use this file:** Read the explanations in order. Mermaid diagrams are included as visual illustrations; they render in many Markdown viewers, including GitHub. If your Markdown app does not render Mermaid, use the code blocks as flowchart descriptions.
 
 ---
